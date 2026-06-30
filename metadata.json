@@ -1,0 +1,6 @@
+{
+  "name": "Mosaed AI Dashboard",
+  "description": "لوحة تحكم ذكية للمطورين ومساعد ذكي يدمج GitHub و Netlify و قواعد البيانات مع دعم PWA للتنزيل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

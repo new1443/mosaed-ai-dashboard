@@ -1,0 +1,18 @@
+{
+  "short_name": "Mosaed AI",
+  "name": "Mosaed AI Smart Developer Dashboard",
+  "description": "لوحة تحكم المساعد الذكي لمشاريع GitHub و Netlify وقواعد البيانات",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3662/3662534.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "display": "standalone",
+  "orientation": "portrait"
+}
